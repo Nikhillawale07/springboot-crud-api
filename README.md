@@ -37,9 +37,9 @@ Ensure you have the following installed before running the project:
 ---
 
 ## 👨‍💻 Author
-[Nikhil Nagnath Lawale](https://www.linkedin.com/in/nikhil-lawale-2911/)  
+[Nikhil Nagnath Lawale](https://www.linkedin.com/in/nikhillawale1999/)  
 📧 Email: nikhillawale2911@gmail.com  
-[GitHub Profile](https://github.com/nikhillawale2911)
+[GitHub Profile](https://github.com/Nikhillawale07?tab=projects)
 
 ---
 
