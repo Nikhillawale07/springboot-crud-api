@@ -35,8 +35,19 @@ Before running the project, make sure you have:
 
 ---
 
+👨‍💻 Author
+Nikhil Nagnath Lawale
+📧 Email: nikhillawale2911@gmail.com
+🌐 LinkedIn: https://www.linkedin.com/in/nikhil-lawale-2911/
+🌐 GitHub: https://github.com/nikhillawale2911
+```
+
 ### Installation
 1️⃣ **Clone the repository**  
 ```bash
 git clone <your-repo-url>
 cd <project-folder>
+
+```text
+
+
