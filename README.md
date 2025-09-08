@@ -5,49 +5,58 @@ A simple **CRUD (Create, Read, Update, Delete) REST API** built using **Spring B
 ---
 
 ## 📌 Features
-- **Create**: Add new records to the database.  
-- **Read**: Retrieve single or multiple records.  
-- **Update**: Modify existing records.  
-- **Delete**: Remove records from the database.  
-- **RESTful endpoints** with JSON input/output.  
-- **Database integration** using MySQL (or H2 for testing).  
+
+* **Create**: Add new records to the database.
+* **Read**: Retrieve single or multiple records.
+* **Update**: Modify existing records.
+* **Delete**: Remove records from the database.
+* **RESTful endpoints** with JSON input/output.
+* **Database integration** using MySQL (or H2 for testing).
 
 ---
 
 ## 🛠️ Technologies Used
-- **Java 17+**  
-- **Spring Boot 3.x**  
-- **Spring Data JPA**  
-- **MySQL / H2 Database**  
-- **Maven / Gradle**  
-- **Postman** (for API testing)  
+
+* **Java 17+**
+* **Spring Boot 3.x**
+* **Spring Data JPA**
+* **MySQL / H2 Database**
+* **Maven / Gradle**
+* **Postman** (for API testing)
 
 ---
 
 ## ⚡ Getting Started
 
 ### Prerequisites
-Before running the project, make sure you have:  
-- **Java JDK 17** or above  
-- **Maven** or **Gradle**  
-- **MySQL database** (or H2 for in-memory testing)  
-- IDE such as **IntelliJ IDEA**, **Eclipse**, or **VS Code**  
+
+Ensure you have the following installed before running the project:
+
+* **Java JDK 17+**
+* **Maven** or **Gradle**
+* **MySQL database** (or H2 for in-memory testing)
+* IDE such as **IntelliJ IDEA**, **Eclipse**, or **VS Code**
 
 ---
 
-👨‍💻 Author
+## 👨‍💻 Author
+
+```text
 Nikhil Nagnath Lawale
 📧 Email: nikhillawale2911@gmail.com
 🌐 LinkedIn: https://www.linkedin.com/in/nikhil-lawale-2911/
 🌐 GitHub: https://github.com/nikhillawale2911
 ```
 
-### Installation
-1️⃣ **Clone the repository**  
+---
+
+## ⚙️ Installation
+
+1️⃣ **Clone the repository**
+
 ```bash
 git clone <your-repo-url>
 cd <project-folder>
-
-```text
+```
 
 
